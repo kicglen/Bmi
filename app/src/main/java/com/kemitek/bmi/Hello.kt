@@ -13,4 +13,5 @@ fun main() {
     println(name.get(1))
     val c='A'
     println(c)
+    println(name)
 }
