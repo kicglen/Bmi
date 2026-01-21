@@ -3,11 +3,20 @@ package com.kemitek.bmi
 class Hello {
 
 }
-
 fun main() {
-    val p = Person()
-    p.hello()
+    val p1 = Person("jack", 65.5f, 1.7f)
+    println(p1.name + " " + p1.bmi())
+    val p2 = Person("Hank", 70f, 1.6f)
+    println(p2.name + " " + p2.bmi())
+    p1.hello()
 
+    //Bmi
+    val w = 65.5f
+    val h = 1.7f
+    val bmi = w / (h * h)
+    println("BMI:"+bmi)
+
+    /*
     println("Hello Kotlin!")
     //Byte, Short, Int, Long
     val age: Int = 20
@@ -23,5 +32,5 @@ fun main() {
     val isAult = false
     //Char
     val c = 'A'
-
+    */
 }
